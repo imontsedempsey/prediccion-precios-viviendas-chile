@@ -1,0 +1,8 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.DS_Store
+Thumbs.db
+reporte_analisis_inmobiliario.zip
+resumen_modelos.csv
+notebooks/*.png

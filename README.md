@@ -44,7 +44,7 @@ Identificar qué factores influyen en el precio de una propiedad y evaluar si t�
 
 ## Cómo ejecutarlo
 ```bash
-git clone https://github.com/<tu-usuario>/prediccion-precios-viviendas-chile.git
+git clone https://github.com/imontsedempsey/prediccion-precios-viviendas-chile.git
 cd prediccion-precios-viviendas-chile
 python -m venv .venv && source .venv/bin/activate   # en Windows: .venv\Scripts\activate
 pip install -r requirements.txt
